@@ -10,7 +10,7 @@ Mon site web personnel.
 
 <a href="https://joko-afk2.github.io/">Personal Website</a>
 
-Expérience de rue cyberpunk, créée avec GPT-6.3 Astra.
+Expérience de rue cyberpunk, créée avec GPT-6.3 Astra (Three.js).
 
 <a href="https://neon-afk2.vercel.app/">NEON</a>
 

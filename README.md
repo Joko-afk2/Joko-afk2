@@ -2,21 +2,23 @@
 
 ### 
 
-Un projet de chatbot en ligne.
-
-<a href="https://yobi-chatbot.onrender.com/">Yobi Chatbot</a>
-
 Mon site web personnel.
 
 <a href="https://joko-afk2.github.io/">Personal Website</a>
+
+Un site qui permet de lire et de comprendre des articles (fait avec Grok 4.5).
+
+<a href="https://folivum.com/">Folivum</a>
 
 Une expérience de rue cyberpunk, créée avec GPT-6.3 Astra (Three.js).
 
 <a href="https://neon-afk2.vercel.app/">NEON</a>
 
-Un site qui permet de lire et de comprendre des articles (fait avec Grok 4.5).
+Un projet de chatbot en ligne.
 
-<a href="https://folivum.com/">Folivum</a>
+<a href="https://yobi-chatbot.onrender.com/">Yobi Chatbot</a>
+
+
 
 </div>
 

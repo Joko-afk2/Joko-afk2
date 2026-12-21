@@ -14,6 +14,10 @@ Expérience de rue cyberpunk, créée avec GPT-6.3 Astra (Three.js).
 
 <a href="https://neon-afk2.vercel.app/">NEON</a>
 
+Un site qui permet de lire et de comprendre des articles
+
+<a href="https://folivum.com/">Folivum</a>
+
 </div>
 
 ---

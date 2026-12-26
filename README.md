@@ -2,7 +2,7 @@
 
 ### 
 
-Mon site web personnel.
+Mon site web personnel (HTML, CSS, JS).
 
 <a href="https://joko-afk2.github.io/">Personal Website</a>
 

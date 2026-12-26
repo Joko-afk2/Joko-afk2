@@ -14,7 +14,7 @@ Une expérience de rue cyberpunk, créée avec GPT-6.3 Astra (Three.js).
 
 <a href="https://neon-afk2.vercel.app/">NEON</a>
 
-Un projet de chatbot en ligne.
+Un projet de chatbot en ligne (Python, HTML, CSS, JS).
 
 <a href="https://yobi-chatbot.onrender.com/">Yobi Chatbot</a>
 

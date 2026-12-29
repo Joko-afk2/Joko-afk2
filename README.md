@@ -2,7 +2,7 @@
 
 ### 
 
-Mon site web personnel (HTML, CSS, JS).
+Mon site web personnel (HTML, CSS, JS et fait avec Grok 4.7).
 
 <a href="https://joko-afk2.github.io/">Personal Website</a>
 

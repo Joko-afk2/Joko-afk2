@@ -16,7 +16,6 @@ Un projet de chatbot en ligne (Python, HTML, CSS, JS).
 
 <a href="https://yobi-chatbot.onrender.com/">Yobi Chatbot</a>
 
-<br><br>
 
 <a href="https://github.com/Joko-afk2/LEAN_project">
   <picture>

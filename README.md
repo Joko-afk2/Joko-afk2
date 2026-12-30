@@ -18,6 +18,14 @@ Un projet de chatbot en ligne (Python, HTML, CSS, JS).
 
 <a href="https://yobi-chatbot.onrender.com/">Yobi Chatbot</a>
 
+<a href="https://github.com/Joko-afk2/LEAN_project">
+  <img src="https://github.com/leanprover.png" alt="Logo Lean" width="80">
+</a>
+
+Des preuves mathématiques formalisées avec Lean 4.
+
+<a href="https://github.com/Joko-afk2/LEAN_project">LEAN_project</a>
+
 
 
 </div>

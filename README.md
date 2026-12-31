@@ -1,6 +1,6 @@
 <div align="center">
 
-Mon site web personnel (HTML, CSS, JS et fait avec Grok 4.7).
+Mon site web personnel (HTML, CSS, JS).
 
 <a href="https://joko-afk2.github.io/">Personal Website</a>
 
